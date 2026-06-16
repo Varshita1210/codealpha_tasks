@@ -68,8 +68,7 @@ python app.py
 
 ## 📸 Project Screenshot
 
-(Add screenshot here later)
-
+![Translator UI](screenshots/translator-ui.png)
 ---
 
 ## 👩‍💻 Author
